@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
+
+
+.bgColor {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  margin: 20px;
+  background-color: var(--primary-color);
+}
+
+input{
+  text-align: center;
+   width: 300px;
+   margin: 20px;
+   padding: 10px;
+}
